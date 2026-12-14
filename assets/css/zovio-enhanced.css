@@ -1,0 +1,307 @@
+/* assets/css/zovio-enhanced.css - Animated Menu Drawer & Cart Drawer Styling */
+
+/* Smooth Keyframes */
+@keyframes drawerSlideStagger {
+  from {
+    opacity: 0;
+    transform: translateX(26px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes cartFloatBag {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(-3deg); }
+}
+
+@keyframes cartItemPopIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes pulseLiveDot {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.35); opacity: 0.6; }
+}
+
+/* ==============================
+   ANIMATED TILE MENU DRAWER
+================================ */
+.zovio-drawer {
+  border-left: none !important;
+  box-shadow: -12px 0 40px rgba(0, 0, 0, 0.18) !important;
+  width: 370px !important;
+  max-width: 92vw !important;
+}
+
+.zovio-drawer-header {
+  background: linear-gradient(135deg, #941a1a 0%, #681010 55%, #3d0808 100%);
+  color: #ffffff;
+  padding: 22px 22px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.zovio-drawer-header::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+  background-size: 14px 14px;
+  pointer-events: none;
+}
+
+.zovio-drawer-tiles {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.drawer-tile-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 15px;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid #ede8e3;
+  text-decoration: none;
+  color: #1a1e21;
+  transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+  opacity: 0;
+}
+
+.offcanvas.show .drawer-tile-item {
+  animation: drawerSlideStagger 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.offcanvas.show .drawer-tile-item:nth-child(1) { animation-delay: 0.04s; }
+.offcanvas.show .drawer-tile-item:nth-child(2) { animation-delay: 0.09s; }
+.offcanvas.show .drawer-tile-item:nth-child(3) { animation-delay: 0.14s; }
+.offcanvas.show .drawer-tile-item:nth-child(4) { animation-delay: 0.19s; }
+.offcanvas.show .drawer-tile-item:nth-child(5) { animation-delay: 0.24s; }
+.offcanvas.show .drawer-tile-item:nth-child(6) { animation-delay: 0.29s; }
+
+.drawer-tile-item:hover {
+  transform: translateX(-4px) translateY(-2px);
+  border-color: rgba(148, 26, 26, 0.35);
+  box-shadow: 0 8px 22px rgba(148, 26, 26, 0.12);
+  background: #fffafa;
+}
+
+.drawer-tile-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.drawer-tile-item:hover .drawer-tile-icon {
+  transform: scale(1.1) rotate(-4deg);
+}
+
+.drawer-live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #22c55e;
+  display: inline-block;
+  animation: pulseLiveDot 1.5s infinite;
+}
+
+/* ==============================
+   ANIMATED CART OFFCANVAS
+================================ */
+.zovio-cart-drawer {
+  width: 410px !important;
+  max-width: 95vw !important;
+  border-left: none !important;
+  box-shadow: -14px 0 44px rgba(0, 0, 0, 0.2) !important;
+}
+
+.zovio-cart-header {
+  background: linear-gradient(135deg, #1a1e21 0%, #3a1212 60%, #941a1a 100%);
+  color: #ffffff;
+  padding: 18px 20px;
+}
+
+.cart-delivery-progress-box {
+  background: linear-gradient(135deg, rgba(148, 26, 26, 0.06), rgba(229, 169, 59, 0.08));
+  border: 1px solid rgba(148, 26, 26, 0.14);
+  border-radius: 14px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+}
+
+.cart-delivery-bar {
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.cart-delivery-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #941a1a, #e5a93b, #16a34a);
+  transition: width 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cart-item-card {
+  background: #ffffff;
+  border: 1px solid #ede8e3;
+  border-radius: 14px;
+  padding: 10px 12px;
+  margin-bottom: 9px;
+  transition: all 0.22s ease;
+  animation: cartItemPopIn 0.3s ease both;
+}
+
+.cart-item-card:hover {
+  border-color: rgba(148, 26, 26, 0.28);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transform: translateY(-1px);
+}
+
+.cart-qty-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f5f3f0;
+  border-radius: 999px;
+  padding: 3px 5px;
+  border: 1px solid #e7e2dc;
+}
+
+.cart-qty-circle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: none;
+  background: #ffffff;
+  color: #1a1e21;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  transition: all 0.18s ease;
+  cursor: pointer;
+}
+
+.cart-qty-circle:hover {
+  background: #941a1a;
+  color: #ffffff;
+  transform: scale(1.08);
+}
+
+.cart-empty-icon-wrap {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(148, 26, 26, 0.1), rgba(229, 169, 59, 0.12));
+  color: #941a1a;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.3rem;
+  margin-bottom: 14px;
+  animation: cartFloatBag 2.8s ease-in-out infinite;
+}
+
+.fbt-mini-card {
+  width: 185px;
+  border: 1px solid #ebe6e0;
+  border-radius: 14px;
+  padding: 9px;
+  background: #faf8f5;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.fbt-mini-card:hover {
+  border-color: rgba(148, 26, 26, 0.35);
+  background: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.cart-checkout-glow {
+  background: linear-gradient(135deg, #941a1a 0%, #c02424 100%);
+  color: #ffffff !important;
+  border: none;
+  box-shadow: 0 8px 22px rgba(148, 26, 26, 0.35);
+  transition: all 0.25s ease;
+}
+
+.cart-checkout-glow:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(148, 26, 26, 0.48);
+  color: #ffffff !important;
+}
+
+/* Dark Mode Overrides for Drawer & Cart */
+[data-theme="dark"] .drawer-tile-item {
+  background: #22272e !important;
+  border-color: #2f353f !important;
+  color: #f1f5f9 !important;
+}
+
+[data-theme="dark"] .drawer-tile-item:hover {
+  background: #282e37 !important;
+  border-color: #941a1a !important;
+}
+
+[data-theme="dark"] .cart-item-card,
+[data-theme="dark"] .fbt-mini-card {
+  background: #22272e !important;
+  border-color: #2f353f !important;
+  color: #f1f5f9 !important;
+}
+
+[data-theme="dark"] .cart-qty-pill {
+  background: #181c22 !important;
+  border-color: #303640 !important;
+}
+
+[data-theme="dark"] .cart-qty-circle {
+  background: #2b313a !important;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .cart-qty-circle:hover {
+  background: #941a1a !important;
+}
+
+[data-theme="dark"] .cart-delivery-progress-box {
+  background: rgba(148, 26, 26, 0.16) !important;
+  border-color: rgba(148, 26, 26, 0.35) !important;
+}
+
+[data-theme="dark"] .cart-delivery-bar {
+  background: rgba(255, 255, 255, 0.1) !important;
+}

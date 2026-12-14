@@ -1,0 +1,546 @@
+/* assets/css/dark-mode.css - Sleek Luxury Dark Theme for ZOVIO */
+
+/* =============================================
+   GLOBAL: Input / Select option text fix
+   (dropdown options black-on-black fix)
+   ============================================= */
+[data-theme="dark"] option {
+  background-color: #22272e !important;
+  color: #f1f5f9 !important;
+}
+
+[data-theme="dark"] select option:checked,
+[data-theme="dark"] select option:hover {
+  background-color: #941a1a !important;
+  color: #ffffff !important;
+}
+
+/* Input placeholder color */
+[data-theme="dark"] input::placeholder,
+[data-theme="dark"] textarea::placeholder {
+  color: #6b7280 !important;
+  opacity: 1;
+}
+
+/* Input typed text color */
+[data-theme="dark"] input,
+[data-theme="dark"] textarea {
+  color: #f1f5f9 !important;
+}
+
+/* Search box specific */
+[data-theme="dark"] .fi-search-box input {
+  color: #f1f5f9 !important;
+  background: transparent !important;
+}
+
+[data-theme="dark"] .fi-search-box input::placeholder {
+  color: #6b7280 !important;
+}
+
+/* Input group text (icons inside inputs) */
+[data-theme="dark"] .input-group-text {
+  background-color: #22272e !important;
+  color: #94a3b8 !important;
+  border-color: #333a44 !important;
+}
+
+/* Badges with bg-light in dark mode */
+[data-theme="dark"] .badge.bg-light {
+  background-color: #2d333b !important;
+  color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .badge.text-dark {
+  color: #e2e8f0 !important;
+}
+
+/* Alert boxes */
+[data-theme="dark"] .alert-warning {
+  background-color: #3d2e00 !important;
+  color: #ffd97d !important;
+  border-color: #5a4200 !important;
+}
+
+[data-theme="dark"] .alert-success {
+  background-color: #0d2e1a !important;
+  color: #6ee7b7 !important;
+  border-color: #134e2a !important;
+}
+
+[data-theme="dark"] .alert-danger {
+  background-color: #2e0d0d !important;
+  color: #fca5a5 !important;
+  border-color: #4e1313 !important;
+}
+
+[data-theme="dark"] .alert-info {
+  background-color: #0d1f2e !important;
+  color: #93c5fd !important;
+  border-color: #1e3a5f !important;
+}
+
+/* Tabs */
+[data-theme="dark"] .nav-tabs {
+  border-color: #282c34 !important;
+}
+
+[data-theme="dark"] .nav-tabs .nav-link {
+  color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .nav-tabs .nav-link.active {
+  background-color: #1a1e24 !important;
+  color: #f8f9fa !important;
+  border-color: #282c34 #282c34 #1a1e24 !important;
+}
+
+[data-theme="dark"] .nav-tabs .nav-link:hover {
+  color: #e2e8f0 !important;
+  border-color: #333a44 !important;
+}
+
+/* Nav pills */
+[data-theme="dark"] .nav-pills .nav-link {
+  color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .nav-pills .nav-link.active {
+  background-color: #941a1a !important;
+  color: #ffffff !important;
+}
+
+/* Table striped rows */
+[data-theme="dark"] .table-striped > tbody > tr:nth-of-type(odd) > * {
+  background-color: rgba(255,255,255,0.03) !important;
+  color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .table > :not(caption) > * > * {
+  color: #e2e8f0 !important;
+  border-color: #282c34 !important;
+}
+
+/* Table hover */
+[data-theme="dark"] .table-hover > tbody > tr:hover > * {
+  background-color: rgba(148,26,26,0.08) !important;
+}
+
+/* Breadcrumb */
+[data-theme="dark"] .breadcrumb-item,
+[data-theme="dark"] .breadcrumb-item a {
+  color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .breadcrumb-item.active {
+  color: #e2e8f0 !important;
+}
+
+/* Modal header/footer */
+[data-theme="dark"] .modal-header,
+[data-theme="dark"] .modal-footer {
+  border-color: #282c34 !important;
+  background-color: #1a1e24 !important;
+}
+
+/* Close button in modals/alerts */
+[data-theme="dark"] .btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* Countdown timer box (reset-password) */
+[data-theme="dark"] #countdown {
+  color: #fbbf24 !important;
+}
+
+/* Password rules hint box */
+[data-theme="dark"] .rounded-3.small[style*="background:#f8f9fa"] {
+  background: #22272e !important;
+  border-color: #333a44 !important;
+}
+
+/* Step badge (forgot/reset password) */
+[data-theme="dark"] .step-badge {
+  background: rgba(148,26,26,0.2) !important;
+  border-color: #5a1a1a !important;
+  color: #fca5a5 !important;
+}
+
+/* Info box bottom of forgot-password */
+[data-theme="dark"] [style*="background:#f8f9fa"][style*="border:1px solid #e9ecef"] {
+  background: #22272e !important;
+  border-color: #333a44 !important;
+  color: #94a3b8 !important;
+}
+
+/* Checkout: payment method radio labels */
+[data-theme="dark"] label.border.rounded-3.bg-light {
+  background-color: #22272e !important;
+  border-color: #333a44 !important;
+  color: #e2e8f0 !important;
+}
+
+/* Checkout: online payment box */
+[data-theme="dark"] #onlinePaymentBox {
+  background-color: #1a1e24 !important;
+  border-color: #333a44 !important;
+  color: #e2e8f0 !important;
+}
+
+/* Checkout: order summary sticky card */
+[data-theme="dark"] .sticky-top.card-custom {
+  background-color: #1a1e24 !important;
+}
+
+/* Order success: success icon box */
+[data-theme="dark"] .success-icon-box {
+  background-color: #0d2e1a !important;
+  color: #6ee7b7 !important;
+}
+
+/* Order success: dashed ref box */
+[data-theme="dark"] [style*="dashed"] {
+  background-color: #22272e !important;
+  border-color: #444d5a !important;
+}
+
+/* Order success: tracking steps */
+[data-theme="dark"] .step-circle {
+  background: #22272e !important;
+  color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .track-step::after {
+  background-color: #333a44 !important;
+}
+
+/* Dashboard */
+[data-theme="dark"] .dashboard-sidebar {
+  background-color: #1a1e24 !important;
+  border-color: #282c34 !important;
+}
+
+/* Reservation success card */
+[data-theme="dark"] .reservation-ref-box,
+[data-theme="dark"] [style*="background: linear-gradient"][style*="rgba(148"] {
+  background: #22272e !important;
+}
+
+/* Route simulation card */
+[data-theme="dark"] .sim-step-card {
+  background-color: #22272e !important;
+  border-color: #333a44 !important;
+  color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .sim-step-card.active-step {
+  background-color: rgba(148,26,26,0.25) !important;
+  border-color: #941a1a !important;
+}
+
+[data-theme="dark"] .sim-step-card.done-step {
+  background-color: rgba(25,135,84,0.15) !important;
+  border-color: #198754 !important;
+}
+
+/* bg-white override for inline styles */
+[data-theme="dark"] [style*="background: #fff"],
+[data-theme="dark"] [style*="background:#fff"],
+[data-theme="dark"] [style*="background: white"],
+[data-theme="dark"] [style*="background:white"] {
+  background-color: #1a1e24 !important;
+  color: #e2e8f0 !important;
+}
+[data-theme="dark"] {
+  --fi-cream: #121417;
+  --fi-ink: #f1f3f5;
+  --fi-card-border: #282c34;
+  --bg-body: #121417;
+  --bg-card: #1a1e24;
+  --text-dark: #f8f9fa;
+  --text-muted: #94a3b8;
+}
+
+[data-theme="dark"] body {
+  background-color: #121417 !important;
+  color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .main-navbar,
+[data-theme="dark"] .studio-navbar,
+[data-theme="dark"] .dashboard-navbar,
+[data-theme="dark"] .checkout-navbar,
+[data-theme="dark"] .booking-navbar,
+[data-theme="dark"] .category-strip,
+[data-theme="dark"] .card-custom,
+[data-theme="dark"] .menu-item-card,
+[data-theme="dark"] .popular-card,
+[data-theme="dark"] .fi-search-box,
+[data-theme="dark"] .modal-content,
+[data-theme="dark"] .offcanvas,
+[data-theme="dark"] .dropdown-menu,
+[data-theme="dark"] .auth-card,
+[data-theme="dark"] .bg-white,
+[data-theme="dark"] .list-group-item,
+[data-theme="dark"] .footer,
+[data-theme="dark"] footer {
+  background-color: #1a1e24 !important;
+  color: #e2e8f0 !important;
+  border-color: #282c34 !important;
+}
+
+/* Dropdown items */
+[data-theme="dark"] .dropdown-menu {
+  background-color: #1a1e24 !important;
+  border: 1px solid #282c34 !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4) !important;
+}
+
+[data-theme="dark"] .dropdown-item {
+  color: #e2e8f0 !important;
+  background-color: transparent !important;
+}
+
+[data-theme="dark"] .dropdown-item:hover,
+[data-theme="dark"] .dropdown-item:focus {
+  background-color: #22272e !important;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .dropdown-item.text-danger {
+  color: #fca5a5 !important;
+}
+
+[data-theme="dark"] .dropdown-item.text-danger:hover {
+  background-color: rgba(220,38,38,0.12) !important;
+  color: #ff7070 !important;
+}
+
+[data-theme="dark"] .dropdown-divider {
+  border-color: #282c34 !important;
+}
+
+/* User dropdown specific — highest specificity */
+[data-theme="dark"] .user-dropdown-menu {
+  background-color: #1a1e24 !important;
+  border: 1px solid #2e343d !important;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.5) !important;
+}
+
+[data-theme="dark"] .user-dropdown-menu .dropdown-item {
+  background-color: transparent !important;
+  color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .user-dropdown-menu .dropdown-item:hover,
+[data-theme="dark"] .user-dropdown-menu .dropdown-item:focus,
+[data-theme="dark"] .user-dropdown-menu .dropdown-item:active {
+  background-color: #22272e !important;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .user-dropdown-menu .dropdown-item.text-danger {
+  color: #fca5a5 !important;
+}
+
+[data-theme="dark"] .user-dropdown-menu .dropdown-item.text-danger:hover {
+  background-color: rgba(220,38,38,0.1) !important;
+  color: #ff9999 !important;
+}
+
+[data-theme="dark"] .user-dropdown-menu hr.dropdown-divider {
+  border-color: #282c34 !important;
+  opacity: 1;
+}
+
+[data-theme="dark"] .bg-light {
+  background-color: #22272e !important;
+  color: #e2e8f0 !important;
+  border-color: #2e343d !important;
+}
+
+[data-theme="dark"] .text-dark,
+[data-theme="dark"] h1, 
+[data-theme="dark"] h2, 
+[data-theme="dark"] h3, 
+[data-theme="dark"] h4, 
+[data-theme="dark"] h5, 
+[data-theme="dark"] h6,
+[data-theme="dark"] strong {
+  color: #f8f9fa !important;
+}
+
+[data-theme="dark"] .text-muted {
+  color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .border,
+[data-theme="dark"] .border-top,
+[data-theme="dark"] .border-bottom,
+[data-theme="dark"] .border-start,
+[data-theme="dark"] .border-end {
+  border-color: #282c34 !important;
+}
+
+[data-theme="dark"] .cat-pill {
+  background-color: #22272e !important;
+  color: #cbd5e1 !important;
+  border-color: #2e343d !important;
+}
+
+[data-theme="dark"] .cat-pill:hover {
+  background-color: #2d333b !important;
+  color: #ff8080 !important;
+}
+
+[data-theme="dark"] .cat-pill.active {
+  background-color: var(--fi-red) !important;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .form-control,
+[data-theme="dark"] .form-select {
+  background-color: #22272e !important;
+  color: #f1f5f9 !important;
+  border-color: #333a44 !important;
+}
+
+[data-theme="dark"] .form-control:focus,
+[data-theme="dark"] .form-select:focus {
+  background-color: #252b33 !important;
+  color: #ffffff !important;
+  border-color: var(--fi-red) !important;
+}
+
+[data-theme="dark"] .table {
+  color: #e2e8f0 !important;
+  border-color: #282c34 !important;
+  --bs-table-bg: #1a1e24 !important;
+  --bs-table-color: #e2e8f0 !important;
+  --bs-table-border-color: #282c34 !important;
+  --bs-table-striped-bg: #1e2228 !important;
+  --bs-table-hover-bg: rgba(148,26,26,0.08) !important;
+}
+
+[data-theme="dark"] .table > :not(caption) > * > * {
+  background-color: #1a1e24 !important;
+  color: #e2e8f0 !important;
+  border-color: #282c34 !important;
+  box-shadow: none !important;
+}
+
+[data-theme="dark"] .table thead,
+[data-theme="dark"] .table-light {
+  background-color: #22272e !important;
+  color: #f8f9fa !important;
+}
+
+[data-theme="dark"] .btn-outline-dark {
+  border-color: #4a5568 !important;
+  color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .btn-outline-dark:hover {
+  background-color: #2d3748 !important;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .btn-light {
+  background-color: #22272e !important;
+  color: #f8f9fa !important;
+  border-color: #333a44 !important;
+}
+
+[data-theme="dark"] .theme-toggle-btn {
+  background: #252b33 !important;
+  color: #f6e05e !important;
+  border-color: #3e4652 !important;
+}
+
+[data-theme="dark"] .cart-qty-btn {
+  background: #252b33 !important;
+  color: #fff !important;
+  border-color: #3e4652 !important;
+}
+
+[data-theme="dark"] .feedback-chip {
+  background-color: #22272e !important;
+  color: #e2e8f0 !important;
+  border-color: #333a44 !important;
+}
+
+/* Beverage Studio Dark Mode Styles */
+[data-theme="dark"] .drink-type-tab {
+  background-color: #22272e !important;
+  color: #e2e8f0 !important;
+  border-color: #333a44 !important;
+}
+
+[data-theme="dark"] .drink-type-tab:hover {
+  border-color: var(--fi-red) !important;
+  color: #ff9999 !important;
+}
+
+[data-theme="dark"] .drink-type-tab.active {
+  background-color: var(--fi-red) !important;
+  color: #ffffff !important;
+  border-color: var(--fi-red) !important;
+}
+
+[data-theme="dark"] .option-card {
+  background-color: #22272e !important;
+  color: #e2e8f0 !important;
+  border-color: #333a44 !important;
+}
+
+[data-theme="dark"] .option-card:hover {
+  background-color: rgba(148, 26, 26, 0.25) !important;
+  border-color: var(--fi-red) !important;
+}
+
+[data-theme="dark"] .option-card.selected {
+  background-color: rgba(148, 26, 26, 0.3) !important;
+  border-color: var(--fi-red) !important;
+}
+
+[data-theme="dark"] .addon-chip {
+  background-color: #22272e !important;
+  color: #cbd5e1 !important;
+  border-color: #333a44 !important;
+}
+
+[data-theme="dark"] .addon-chip:hover {
+  background-color: rgba(148, 26, 26, 0.25) !important;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .addon-chip.selected {
+  background-color: var(--fi-red) !important;
+  color: #ffffff !important;
+  border-color: var(--fi-red) !important;
+}
+
+[data-theme="dark"] hr {
+  border-color: #2e343d !important;
+  opacity: 0.8;
+}
+
+/* Floating & Navbar Theme Switcher Button */
+.theme-toggle-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid rgba(0, 0, 0, 0.1);
+  background: #ffffff;
+  color: #1a202c;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.theme-toggle-btn:hover {
+  transform: scale(1.08);
+}

@@ -1,0 +1,3 @@
+# Local environment & secret configuration
+.env
+config/local.php
